@@ -1,0 +1,12 @@
+PAINTBALL PVP
+
+Conteúdo:
+- index.html: jogo Paintball PVP.
+
+Como testar:
+1. Extraia esta pasta.
+2. Abra index.html em um navegador moderno, de preferência no celular em modo paisagem.
+
+Para gerar um APK:
+Use esta pasta como conteúdo web de um projeto Android com WebView ou Capacitor.
+O arquivo incluído ainda não é um APK instalável.
